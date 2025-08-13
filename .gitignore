@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# Expo
+.expo/
+.expo-shared/
+# VSCode
+.vscode/
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# Environment variables
+.env
+.env.*
+# Build output
+dist/
+build/
+# SQLite/Database
+*.sqlite
+*.db
+*.db-journal
+# Misc
+*.log
+.idea/
+*.iml
+# TypeScript cache
+*.tsbuildinfo
+# Expo web build
+web-build/
