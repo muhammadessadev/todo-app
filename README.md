@@ -1,6 +1,6 @@
 # TodoApp
 
-A full-stack Todo application built with **React Native (Expo)** for the frontend and **Node.js/Express** with **PostgreSQL** for the backend.
+A full-stack Todo application built with **React Native (Expo)** for the frontend and **Node.js/Express** with **PostgreSQL** for the backend..
 
 ---
 
